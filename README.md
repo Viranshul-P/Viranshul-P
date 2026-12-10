@@ -1,51 +1,100 @@
-### Hi, I'm Viranshul 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0f2027,50:203a43,100:2c5364&text=Viranshul&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Software%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Viranshul, AI/ML Engineer and Software Engineer"/>
 
-I build machine learning projects end to end, from data and training through to a live demo, and I fix bugs in the open-source libraries I use.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=2C9BB5&center=true&vCenter=true&width=560&lines=Building+LLM+agents+and+ML+systems;23+merged+PRs+into+PyTorch%2C+Keras%2C+SymPy+and+more;%F0%9F%8F%86+Winner+%E2%80%94+UniHack+2026" alt="Building LLM agents and ML systems. 23 merged PRs into PyTorch, Keras, SymPy and more. Winner, UniHack 2026."/>
+</p>
 
-- **22 merged pull requests** across 10 open-source projects, including Keras, SymPy, Apache Beam and Kornia
-- I compete in hackathons as part of **Team Beyonders**
-- Most of my work is in Python and PyTorch, with TypeScript for the web side
+<p align="center">
+  <img src="https://img.shields.io/badge/🏆_UniHack_2026-Winner-E8A317?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Open_source-23_merged_PRs-2C9BB5?style=flat-square&logo=github"/>
+  <a href="https://huggingface.co/viranshul"><img src="https://img.shields.io/badge/Hugging_Face-viranshul-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/></a>
+</p>
 
----
+## 🚀 Featured work
 
-#### 🔧 Featured projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Project | What it is | Links |
-|---|---|---|
-| **[Airlock](https://github.com/Viranshul-P/vultr-agent-rush)** | An accounts-payable AI agent that opens every invoice in a disposable gVisor sandbox, so a malicious invoice can't reach money, secrets or servers. 22 of 22 attacks caught with 0 false positives. Built for the Vultr Agent Rush hackathon. | [Demo video](https://youtu.be/fOS1BW82LaI) |
-| **[Pauseline](https://github.com/Viranshul-P/paypal-ai-hackathon)** | Spots scam pressure in how a payment is described (English, Hindi or a mix), holds the money with a PayPal authorisation and asks a trusted family member before it is sent. Uses an on-device ML model plus an open-weight LLM. | [Live demo](https://pauseline-production.up.railway.app) |
-| **[TerraScan](https://github.com/Viranshul-P/terrascan)** | Measures how well a land-use model trained on European satellite images works on Indian land. Fine-tuning on hand-labelled Gujarat patches raised accuracy from 45% to 68%. The full pipeline also runs in the browser with ONNX Runtime Web. | [Live site](https://terrascan-five.vercel.app) · [Model](https://huggingface.co/viranshul/terrascan-efficientnet-b0-india) · [Dataset](https://huggingface.co/datasets/viranshul/terrascan-india-gujarat) |
-| **[nightowl-llm](https://github.com/Viranshul-P/nightowl-llm)** | A local Ollama agent with tools, plus a small model (Qwen3-1.7B + LoRA) that learns by fine-tuning its own weights and keeps an update only if it passes a held-out quiz without forgetting. | |
+### [Veritas](https://github.com/Priyanshu-byte-coder/veritas-product-intelligence) 🏆
+**Winner · UniHack 2026**<br/>
+Grounded product intelligence for industrial commerce: every attribute cites its source. 99.7% precision, 303 tests.<br/>
+[Live](https://p01--veritas--cpsw6n4zwxkk.code.run) · [API](https://p01--veritas--cpsw6n4zwxkk.code.run/docs)
 
----
+</td>
+<td width="50%" valign="top">
 
-#### 🌍 Open-source contributions
+### [Twine](https://github.com/Yagnik-Trivedi/dating-agent)
+**Nebius × NVIDIA Global AI Hackathon**<br/>
+AI agents that have the first conversation in your voice, then judge compatibility with quoted evidence. Built on NVIDIA Nemotron.<br/>
+[Live](https://twine-ai.vercel.app)
 
-| Project | Merged | Example |
-|---|---|---|
-| [kornia/kornia](https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged) | 6 | [Build undistort_image's half-precision map in float32](https://github.com/kornia/kornia/pull/6577) |
-| [sympy/sympy](https://github.com/sympy/sympy/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged) | 4 | [Use precedence_Mul for negative products in LaTeX and pretty printing](https://github.com/sympy/sympy/pull/30932) |
-| [apache/beam](https://github.com/apache/beam/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged) | 3 | [Fix WriteToAvro for schema'd rows with map, nullable or repeated fields](https://github.com/apache/beam/pull/41736) |
-| [keras-team/keras](https://github.com/keras-team/keras/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged) | 2 | [Compute a stable variance in torch and NumPy `moments`](https://github.com/keras-team/keras/pull/24113) |
-| [arviz-devs/arviz-stats](https://github.com/arviz-devs/arviz-stats/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged) | 2 | [Fit pareto_khat on the weights when log_weights=True](https://github.com/arviz-devs/arviz-stats/pull/516) |
-| [docling-project/docling](https://github.com/docling-project/docling/pull/5253) | 1 | Keep CSV fields larger than the default csv limit |
-| [roboflow/supervision](https://github.com/roboflow/supervision/pull/3007) | 1 | Report the real frame rate of browser-recorded WebM |
-| [open-edge-platform/anomalib](https://github.com/open-edge-platform/anomalib/pull/3907) | 1 | Use learned thresholds when normalization is disabled |
-| [sktime/sktime](https://github.com/sktime/sktime/pull/11428) | 1 | Fix a `NormalHedgeEnsemble` crash when no estimator has positive regret |
-| [pydantic/pydantic](https://github.com/pydantic/pydantic/pull/14200) | 1 | Remove unused V1 validator test helpers |
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-I also have open pull requests to PyTorch, JAX, OpenCV and Apache TVM. [See all my merged PRs →](https://github.com/search?q=is%3Apr+author%3AViranshul-P+is%3Amerged+-user%3AViranshul-P+-user%3ARushin-Mod&type=pullrequests)
+### [Airlock](https://github.com/Viranshul-P/vultr-agent-rush)
+**Vultr Agent Rush Hackathon**<br/>
+An accounts-payable AI agent that opens every invoice in a disposable gVisor sandbox. 22/22 attacks caught, 0 false positives.<br/>
+[Demo video](https://youtu.be/fOS1BW82LaI)
 
----
+</td>
+<td width="50%" valign="top">
 
-#### 🛠️ Tools I use
+### [Pauseline](https://github.com/Viranshul-P/paypal-ai-hackathon)
+**PayPal AI Hackathon**<br/>
+Catches scam pressure in English and Hindi, holds the payment with PayPal and asks family before money leaves.<br/>
+[Live](https://pauseline-production.up.railway.app)
 
-- **ML:** PyTorch · Keras · Hugging Face · ONNX Runtime · LoRA fine-tuning · Ollama
-- **Languages:** Python · TypeScript · JavaScript
-- **Deployment:** Vercel · Railway · Vultr
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
----
+### [TerraScan](https://github.com/Viranshul-P/terrascan)
+Domain shift in satellite land-use classification, Europe → India. Fine-tuning lifted accuracy from 45% to 68%, and the full pipeline runs in the browser with ONNX Runtime Web.<br/>
+[Live](https://terrascan-five.vercel.app) · [Model](https://huggingface.co/viranshul/terrascan-efficientnet-b0-india) · [Dataset](https://huggingface.co/datasets/viranshul/terrascan-india-gujarat)
 
-#### 📫 Find me
+</td>
+</tr>
+</table>
 
-[Hugging Face](https://huggingface.co/viranshul)
+## 🌍 Open source
+
+Merged contributions to:
+
+<p>
+  <a href="https://github.com/pytorch/pytorch/pull/202062"><img src="https://img.shields.io/badge/PyTorch-1-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/></a>
+  <a href="https://github.com/kornia/kornia/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged"><img src="https://img.shields.io/badge/Kornia-6-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/></a>
+  <a href="https://github.com/sympy/sympy/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged"><img src="https://img.shields.io/badge/SymPy-4-3B5526?style=for-the-badge&logo=sympy&logoColor=white"/></a>
+  <a href="https://github.com/apache/beam/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged"><img src="https://img.shields.io/badge/Apache_Beam-3-F26B00?style=for-the-badge&logo=apache&logoColor=white"/></a>
+  <a href="https://github.com/keras-team/keras/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged"><img src="https://img.shields.io/badge/Keras-2-D00000?style=for-the-badge&logo=keras&logoColor=white"/></a>
+  <a href="https://github.com/arviz-devs/arviz-stats/pulls?q=is%3Apr+author%3AViranshul-P+is%3Amerged"><img src="https://img.shields.io/badge/ArviZ-2-1F4E79?style=for-the-badge"/></a>
+  <a href="https://github.com/pydantic/pydantic/pull/14200"><img src="https://img.shields.io/badge/Pydantic-1-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/></a>
+  <a href="https://github.com/docling-project/docling/pull/5253"><img src="https://img.shields.io/badge/Docling-1-2B2B2B?style=for-the-badge"/></a>
+  <a href="https://github.com/roboflow/supervision/pull/3007"><img src="https://img.shields.io/badge/Supervision-1-6706CE?style=for-the-badge&logo=roboflow&logoColor=white"/></a>
+  <a href="https://github.com/open-edge-platform/anomalib/pull/3907"><img src="https://img.shields.io/badge/Anomalib-1-0071C5?style=for-the-badge&logo=intel&logoColor=white"/></a>
+  <a href="https://github.com/sktime/sktime/pull/11428"><img src="https://img.shields.io/badge/sktime-1-0C457D?style=for-the-badge"/></a>
+</p>
+
+## 🛠️ Tech stack
+
+**AI / ML**<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,anaconda"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/NVIDIA_NIM-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java,rust,bash"/>
+
+**Backend & frontend**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,nextjs,tailwind,postgres,mongodb,redis"/>
+
+**Cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,vercel,linux,git"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0f2027,50:203a43,100:2c5364" width="100%"/>
