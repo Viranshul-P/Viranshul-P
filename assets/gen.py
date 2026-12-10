@@ -9,7 +9,12 @@ import pathlib, re, urllib.request
 OUT = pathlib.Path(__file__).parent
 ICONS = "https://cdn.jsdelivr.net/npm/simple-icons@{1}/icons/{0}.svg"
 # AWS and Azure logos were dropped from newer simple-icons releases, so they come from older ones
-OLD = {"amazonwebservices": "14.0.0", "microsoftazure": "11.0.0"}
+OLD = {"amazonwebservices": "14.0.0", "microsoftazure": "11.0.0", "linkedin": "13.0.0"}
+
+
+def icon(slug):
+    svg_text = urllib.request.urlopen(ICONS.format(slug, OLD.get(slug, "16.40.0"))).read().decode()
+    return re.search(r'<path d="([^"]+)"', svg_text).group(1)
 
 STYLE = """
 <style>
@@ -66,12 +71,12 @@ tiles = "".join(
     f'<text x="{576 + i * 136}" y="140" font-size="11.5" class="mu sans">{t}</text></g>'
     for i, (n, t) in enumerate(stats))
 (OUT / "header.svg").write_text(svg(1000, 220,
-    "Viranshul, AI/ML Engineer and Software Engineer. 23 merged upstream PRs, 11 open-source projects, winner of UniHack 2026.",
+    "Viranshul Panchal, AI/ML Engineer and Software Engineer, B.Tech CSE at Ahmedabad University. 23 merged upstream PRs, 11 open-source projects, winner of UniHack 2026.",
     dots(560, 26, 25, 2) + dots(560, 182, 25, 2) +
     '<text x="48" y="68" font-size="15" class="ac">~/viranshul</text>'
-    '<text x="46" y="120" font-size="46" font-weight="700" class="fg">Viranshul</text>'
+    '<text x="46" y="118" font-size="40" font-weight="700" class="fg">Viranshul Panchal</text>'
     '<text x="48" y="154" font-size="19" class="mu sans">AI/ML Engineer · Software Engineer</text>'
-    '<text x="48" y="184" font-size="13.5" class="mu">LLM agents · ML systems · open source</text>' + tiles), encoding="utf-8")
+    '<text x="48" y="184" font-size="13.5" class="mu">B.Tech CSE · Ahmedabad University · India</text>' + tiles), encoding="utf-8")
 
 # ---------- project cards (one image each, so each card links to its repo)
 projects = [  # file, width, tag, title, description lines, chips, big mark on the right (wide card only)
@@ -150,7 +155,7 @@ for s, (label, items) in enumerate(stack):
     y0 = 30 + s * SEC
     parts.append(f'<text x="48" y="{y0 + 20}" font-size="11.5" letter-spacing="1" class="ac">{esc(label)}</text>')
     for i, (slug, name, color) in enumerate(items):
-        path = re.search(r'<path d="([^"]+)"', urllib.request.urlopen(ICONS.format(slug, OLD.get(slug, "16.40.0"))).read().decode()).group(1)
+        path = icon(slug)
         x, y = 48 + i * (TW + TG), y0 + 34
         fill = f'fill="#{color}"' if color else 'class="fg"'
         parts.append(f'<g class="pop" style="animation-delay:{.05 + n * .03:.2f}s">'
@@ -161,4 +166,12 @@ for s, (label, items) in enumerate(stack):
 (OUT / "stack.svg").write_text(svg(1000, 30 + len(stack) * SEC + 10,
     "Tech stack: " + "; ".join(f"{l}: " + ", ".join(i[1] for i in items) for l, items in stack), "".join(parts)),
     encoding="utf-8")
+
+# ---------- contact buttons (one image each so each one links)
+for f, slug, label, color in [("linkedin", "linkedin", "LinkedIn", "0A66C2"), ("email", "gmail", "Email", "EA4335"),
+                              ("huggingface", "huggingface", "Hugging Face", "FFD21E")]:
+    (OUT / f"c-{f}.svg").write_text(svg(220, 56, label,
+        f'<path d="{icon(slug)}" fill="#{color}" transform="translate(22,16) scale(1)"/>'
+        f'<text x="58" y="33" font-size="15" class="fg sans">{label}</text>'
+        '<path d="M192 22 L198 28 L192 34" fill="none" class="acs" stroke-width="2"/>'), encoding="utf-8")
 print("ok")
