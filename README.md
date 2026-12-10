@@ -1,26 +1,13 @@
-<img src="assets/header.svg" width="100%" alt="Viranshul, AI/ML Engineer and Software Engineer. Winner of UniHack 2026, 23 merged upstream pull requests."/>
+<img src="assets/header.svg" width="100%" alt="Viranshul, AI/ML Engineer and Software Engineer. 23 merged upstream PRs, 11 open-source projects, winner of UniHack 2026."/>
 
-### Selected work
+<a href="https://github.com/Priyanshu-byte-coder/veritas-product-intelligence"><img src="assets/p-veritas.svg" width="100%" alt="Veritas, winner of UniHack 2026: grounded product intelligence where every attribute cites its source."/></a>
+<a href="https://github.com/Yagnik-Trivedi/dating-agent"><img src="assets/p-twine.svg" width="49.5%" alt="Twine, Nebius x NVIDIA AI Hackathon: AI agents that have the first chat for you."/></a>
+<a href="https://github.com/Viranshul-P/vultr-agent-rush"><img src="assets/p-airlock.svg" width="49.5%" alt="Airlock, Vultr Agent Rush: an accounts-payable agent in a disposable sandbox."/></a>
+<a href="https://github.com/Viranshul-P/paypal-ai-hackathon"><img src="assets/p-pauseline.svg" width="49.5%" alt="Pauseline, PayPal AI Hackathon: holds scam payments until family approves."/></a>
+<a href="https://github.com/Viranshul-P/terrascan"><img src="assets/p-terrascan.svg" width="49.5%" alt="TerraScan: satellite land-use domain shift from Europe to India."/></a>
 
-| Project | Built for | Result |
-|:--|:--|:--|
-| **[Veritas](https://github.com/Priyanshu-byte-coder/veritas-product-intelligence)** <br/><sub>Product data where every attribute cites its source</sub> | UniHack 2026 | 🏆 **Winner** · 99.7% precision · [live](https://p01--veritas--cpsw6n4zwxkk.code.run) |
-| **[Twine](https://github.com/Yagnik-Trivedi/dating-agent)** <br/><sub>AI agents that have the first chat for you, in your voice</sub> | Nebius × NVIDIA AI Hackathon | NVIDIA Nemotron · [live](https://twine-ai.vercel.app) |
-| **[Airlock](https://github.com/Viranshul-P/vultr-agent-rush)** <br/><sub>Invoice-paying agent that runs in a throwaway sandbox</sub> | Vultr Agent Rush | 22/22 attacks caught · [video](https://youtu.be/fOS1BW82LaI) |
-| **[Pauseline](https://github.com/Viranshul-P/paypal-ai-hackathon)** <br/><sub>Holds scam payments until family checks them</sub> | PayPal AI Hackathon | [live](https://pauseline-production.up.railway.app) |
-| **[TerraScan](https://github.com/Viranshul-P/terrascan)** <br/><sub>Satellite land-use model, Europe → India</sub> | Research | 45% → 68% accuracy · [live](https://terrascan-five.vercel.app) |
+<a href="https://github.com/search?q=is%3Apr+author%3AViranshul-P+is%3Amerged+-user%3AViranshul-P+-user%3ARushin-Mod&type=pullrequests"><img src="assets/oss.svg" width="100%" alt="23 merged pull requests across 11 open-source projects, including PyTorch, Keras, SymPy and Apache Beam."/></a>
 
-### Open source
+<img src="assets/stack.svg" width="100%" alt="Tech stack: PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face, LangChain, Ollama, ONNX, OpenCV, NVIDIA; Python, TypeScript, JavaScript, C++, Java, Rust; FastAPI, Flask, Node.js, React, Next.js, PostgreSQL, Redis, MongoDB; AWS, Google Cloud, Azure, Docker, Kubernetes, GitHub Actions, Vercel, Linux, Git."/>
 
-<a href="https://github.com/search?q=is%3Apr+author%3AViranshul-P+is%3Amerged+-user%3AViranshul-P+-user%3ARushin-Mod&type=pullrequests"><img src="assets/oss.svg" width="100%" alt="23 merged pull requests across 11 projects: Kornia, SymPy, Apache Beam, Keras, ArviZ, PyTorch, Pydantic, Docling, Supervision, Anomalib and sktime."/></a>
-
-### Stack
-
-```
-ml        pytorch · tensorflow · keras · jax · hugging face · onnx · langchain · ollama
-lang      python · typescript · javascript · c++ · java · rust
-web       fastapi · flask · node · react · next.js · postgres · redis · mongodb
-infra     aws · gcp · azure · docker · kubernetes · github actions · vercel
-```
-
-<sub>[huggingface.co/viranshul](https://huggingface.co/viranshul)</sub>
+<p align="center"><sub><a href="https://huggingface.co/viranshul">Hugging Face</a> · <a href="https://p01--veritas--cpsw6n4zwxkk.code.run">Veritas live</a> · <a href="https://twine-ai.vercel.app">Twine live</a> · <a href="https://pauseline-production.up.railway.app">Pauseline live</a> · <a href="https://terrascan-five.vercel.app">TerraScan live</a></sub></p>
